@@ -1,11 +1,12 @@
 ﻿"use client";
-
+//test
+// Home page for the classroom Bluebook spinner.
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import WheelOfFortune from "@armin-eslami/wheel-of-fortune";
 import { SPINNER_ITEMS, type SpinnerItem } from "@/lib/spinner-items";
 
-export default function Home() {
+import { SPINNER_ITEMS, type SpinnerItem } from "@/lib/spinner-items";`r`n`r`nexport default function Home() {
   const [selectedItem, setSelectedItem] = useState<SpinnerItem | null>(null);
   const [isSpinning, setIsSpinning] = useState(false);
   const [targetSegmentId, setTargetSegmentId] = useState<number>();
@@ -181,3 +182,5 @@ export default function Home() {
     </main>
   );
 }
+
+
