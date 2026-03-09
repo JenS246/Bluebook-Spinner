@@ -1,0 +1,66 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - paragraph [ref=e4]: Bluebook 22nd Edition Classroom Tool
+      - heading "Spin for a rule, table, or Bluepages review prompt." [level=1] [ref=e5]
+      - paragraph [ref=e6]: Each spin lands on a Bluebook reference for students to find, explain, and apply. The wheel uses short references and prompts rather than reproducing the book itself.
+      - generic [ref=e7]:
+        - button "Spin the Wheel" [ref=e8] [cursor=pointer]
+        - link "Bluebook site" [ref=e9] [cursor=pointer]:
+          - /url: https://www.legalbluebook.com/
+    - generic [ref=e10]:
+      - generic [ref=e13]:
+        - generic [ref=e16]: Bluebook
+        - generic:
+          - generic:
+            - strong: B1
+            - generic: Bluepages
+          - generic:
+            - strong: B10
+            - generic: Cases
+          - generic:
+            - strong: R1
+            - generic: Sentences
+          - generic:
+            - strong: R3
+            - generic: Id. & Supra
+          - generic:
+            - strong: R4
+            - generic: Short Forms
+          - generic:
+            - strong: R5
+            - generic: Quotations
+          - generic:
+            - strong: R6
+            - generic: Abbrev.
+          - generic:
+            - strong: R10
+            - generic: Cases
+          - generic:
+            - strong: R12
+            - generic: Statutes
+          - generic:
+            - strong: R16
+            - generic: Periodicals
+          - generic:
+            - strong: R18
+            - generic: Online
+          - generic:
+            - strong: T1
+            - generic: Jurisdictions
+          - generic:
+            - strong: T6
+            - generic: Case Names
+      - complementary [ref=e17]:
+        - paragraph [ref=e18]: Current prompt
+        - heading "Ready for the first spin" [level=2] [ref=e19]
+        - paragraph [ref=e20]: Use the wheel to call on a Bluebook topic, then have a student locate the rule or table and share the proper citation form.
+        - generic [ref=e21]:
+          - paragraph [ref=e22]: In class
+          - paragraph [ref=e23]: Spin, find the reference, and give one quick explanation or correction.
+        - generic [ref=e24]:
+          - paragraph [ref=e25]: Take home
+          - paragraph [ref=e26]: After class, expand the topic into a full citation example or short written rule summary.
+  - button "Open Next.js Dev Tools" [ref=e32] [cursor=pointer]:
+    - img [ref=e33]
+  - alert [ref=e36]
