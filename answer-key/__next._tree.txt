@@ -1,0 +1,2 @@
+:HL["/Bluebook-Spinner/_next/static/chunks/b68c6b73658f080b.css","style"]
+0:{"buildId":"u1hI1-JAto1n8n4dTqBMR","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"answer-key","paramType":null,"paramKey":"answer-key","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

@@ -109,7 +109,7 @@ What to listen for:
 
 Acceptable short answer:
 - A statute citation usually includes the title number, the code abbreviation, and the section number.
-- Example structure: `42 U.S.C. ง 1983`.
+- Example structure: `42 U.S.C. ยง 1983`.
 - State-code format depends on the jurisdiction's entry in Table T1.
 
 Common miss:
