@@ -1,0 +1,10 @@
+{
+  "title": "Bluebook Spinner",
+  "description": "A classroom spinner for Bluebook 22nd Edition review prompts.",
+  "tags": [
+    "bluebook"
+  ],
+  "source": "https://github.com/JenS246/Bluebook-Spinner (GitHub Pages: https://jens246.github.io/Bluebook-Spinner/)",
+  "build": "npm ci && npm run build",
+  "public": "dist"
+}

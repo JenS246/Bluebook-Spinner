@@ -1,4 +1,3 @@
-﻿import Link from "next/link";
 import { ANSWER_KEY_ENTRIES } from "@/lib/answer-key";
 import { SPINNER_ITEMS } from "@/lib/spinner-items";
 
@@ -21,9 +20,9 @@ export default function AnswerKeyPage() {
           ))}
         </div>
         <div className="hero-actions">
-          <Link className="spin-button" href="/">
+          <a className="spin-button" href="../">
             Back to Spinner
-          </Link>
+          </a>
           <a
             className="source-link"
             href="https://www.legalbluebook.com/bluebook/v22/quick-style-guide"

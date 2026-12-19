@@ -1,6 +1,5 @@
 "use client";
 // Home page for the classroom Bluebook spinner.
-import Link from "next/link";
 import { useMemo, useState } from "react";
 import WheelOfFortune from "@armin-eslami/wheel-of-fortune";
 import { SPINNER_ITEMS, type SpinnerItem } from "@/lib/spinner-items";
@@ -77,9 +76,9 @@ export default function Home() {
           >
             Bluebook Style Guide
           </a>
-          <Link className="source-link answer-link" href="/answer-key">
+          <a className="source-link answer-link" href="./answer-key/">
             Answer Key
-          </Link>
+          </a>
         </div>
       </section>
 
